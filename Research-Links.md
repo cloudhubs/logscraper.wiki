@@ -12,9 +12,9 @@ Description == Usable if log is in XML format
 
 Description == A Python library to work with Loggly's APIs
 
-**A toolkit for automated log parsing** [ICSE'19, TDSC'18, DSN'16] == https://github.com/logpai/logparser
+**Logpai** == https://github.com/logpai/logparser
 
-Description == Contains several links to papers and tools.
+Description == Contains several links to papers and tools. Logparser provides a toolkit and benchmarks for automated log parsing, which is a crucial step towards structured log analytics. By applying logparser, users can automatically learn event templates from unstructured logs and convert raw log messages into a sequence of structured events.
 
 **Syslog-ng** == https://www.syslog-ng.com/products/open-source-log-management/
 
