@@ -9,3 +9,7 @@ Description == Usable if log is in XML format
 A toolkit for automated log parsing [ICSE'19, TDSC'18, DSN'16] == https://github.com/logpai/logparser
 
 Description == 
+
+Syslog-ng == https://www.syslog-ng.com/products/open-source-log-management/
+
+Description == collect, parse, classify, rewrite and correlate logs from across your infrastructure and store or route them to log analysis tools
