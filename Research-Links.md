@@ -13,3 +13,7 @@ Description ==
 **Syslog-ng** == https://www.syslog-ng.com/products/open-source-log-management/
 
 Description == collect, parse, classify, rewrite and correlate logs from across your infrastructure and store or route them to log analysis tools
+
+# Papers
+**Advances and Challenges in Log Analysis** - https://dl-acm-org.ezproxy.baylor.edu/doi/abs/10.1145/2076796.2082137
+Description: provides a broad overview of the different contexts logging can be used in and the challenges of analyzing logs in these different contexts.
