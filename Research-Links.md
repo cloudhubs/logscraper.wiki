@@ -18,6 +18,9 @@ Description == Contains several links to papers and tools.
 
 Description == collect, parse, classify, rewrite and correlate logs from across your infrastructure and store or route them to log analysis tools. Not best with Python but can be used with older versions of Python.
 
+**Graylog** == https://www.graylog.org/products/open-source
+
+Description == possible solution to log management and error identification.
 
 # Papers
 **Identifying impactful service system problems via log analysis** https://dl-acm-org.ezproxy.baylor.edu/doi/abs/10.1145/3236024.3236083
@@ -31,7 +34,3 @@ Description: Discusses the different contexts logs are used in, the issues of in
 **A Search-based Approach for Accurate Identification of Log Message Formats** https://orbilu.uni.lu/bitstream/10993/35286/1/ICPC-2018.pdf
 
 Description: Presents the MoLFI approach, which recasts the log message identification problem as a multi-objective problem. This includes a possible tool as a result of the research.
-
-**Graylog** == https://www.graylog.org/products/open-source
-
-Description == possible solution to log management and error identification.
