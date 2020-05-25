@@ -10,7 +10,7 @@ Description == Usable if log is in XML format
 
 Description == A Python library to work with Loggly's APIs
 
-A toolkit for automated log parsing [ICSE'19, TDSC'18, DSN'16] == https://github.com/logpai/logparser
+**A toolkit for automated log parsing** [ICSE'19, TDSC'18, DSN'16] == https://github.com/logpai/logparser
 
 Description == 
 
