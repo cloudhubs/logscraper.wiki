@@ -31,3 +31,7 @@ Description: Discusses the different contexts logs are used in, the issues of in
 **A Search-based Approach for Accurate Identification of Log Message Formats** https://orbilu.uni.lu/bitstream/10993/35286/1/ICPC-2018.pdf
 
 Description: Presents the MoLFI approach, which recasts the log message identification problem as a multi-objective problem. This includes a possible tool as a result of the research.
+
+**Graylog** == https://www.graylog.org/products/open-source
+
+Description == possible solution to log management and error identification.
