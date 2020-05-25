@@ -17,3 +17,13 @@ Description ==
 **Syslog-ng** == https://www.syslog-ng.com/products/open-source-log-management/
 
 Description == collect, parse, classify, rewrite and correlate logs from across your infrastructure and store or route them to log analysis tools. Not best with Python but can be used with older versions of Python.
+
+
+# Papers
+**Identifying impactful service system problems via log analysis** https://dl-acm-org.ezproxy.baylor.edu/doi/abs/10.1145/3236024.3236083
+
+Description: discusses methods of determining which log statements are impactful using clustering algorithms and their effectiveness and efficiency
+
+**Advances and Challenges in Log Analysis** https://dl-acm-org.ezproxy.baylor.edu/doi/abs/10.1145/2076796.2082137
+
+Description: Discusses the different contexts logs are used in, the issues of interpreting logs in these different contexts, and the importance of managing logs.
