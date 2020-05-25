@@ -1,6 +1,6 @@
 general-log-parser 0.1.7 == https://pypi.org/project/general-log-parser/
 
-Description == Usable if log is in the form of a series of strings separated by tab or some kind of special field separator.
+Description == uses normalization definition files in order to tag log entries. The definition files are written in XML.
 
 pylogsparser 0.8 == https://pypi.org/project/pylogsparser/
 
