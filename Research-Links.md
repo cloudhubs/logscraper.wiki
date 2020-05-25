@@ -22,6 +22,10 @@ Description == collect, parse, classify, rewrite and correlate logs from across 
 
 Description == possible solution to log management and error identification.
 
+**logpai/logparser** == https://github.com/logpai/logparser
+
+Description == Can convert raw and unstructured log messages into a sequence of structured events.
+
 # Papers
 **Identifying impactful service system problems via log analysis** https://dl-acm-org.ezproxy.baylor.edu/doi/abs/10.1145/3236024.3236083
 
