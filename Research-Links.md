@@ -27,3 +27,7 @@ Description: discusses methods of determining which log statements are impactful
 **Advances and Challenges in Log Analysis** https://dl-acm-org.ezproxy.baylor.edu/doi/abs/10.1145/2076796.2082137
 
 Description: Discusses the different contexts logs are used in, the issues of interpreting logs in these different contexts, and the importance of managing logs.
+
+**A Search-based Approach for Accurate Identification of Log Message Formats** https://orbilu.uni.lu/bitstream/10993/35286/1/ICPC-2018.pdf
+
+Description: Presents the MoLFI approach, which recasts the log message identification problem as a multi-objective problem. This includes a possible tool as a result of the research.
